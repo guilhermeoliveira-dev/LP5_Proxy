@@ -1,6 +1,7 @@
-# LP5_Projeto_Base
+# LP5_Proxy
 
-Este projeto visa servir como base para as atividades feitas para a disciplina de Linguagem de Programação 5, que tem como intuito desenvolver padrões de projeto em java, incluindo testes e diagramas de classe como documentação.
+Neste projeto foi implementado um sistema de gestão de conexões de banco de dados, com a separação entre conexões 
+físicas de bancos e dados e o objeto que é exposto através do uso de uma proxy, assim utilizando-se do padrão Proxy.
 
 ## Diagrama de Classe
 
